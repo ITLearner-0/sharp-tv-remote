@@ -46,7 +46,7 @@ aucune donnée les concernant.
 
 ## Contact
 
-Éditeur : AnthLab · Questions : **contact.anthlab@gmail.com**
+Éditeur : AnthLabs · Questions : **contact.anthlab@gmail.com**
 
 ---
 
@@ -96,4 +96,4 @@ OmniZap is not directed at children under 13 and does not knowingly collect data
 
 ## Contact
 
-Publisher: AnthLab · Questions: **contact.anthlab@gmail.com**
+Publisher: AnthLabs · Questions: **contact.anthlab@gmail.com**

@@ -2,7 +2,7 @@
 
 *Dernière mise à jour : 9 novembre 2026* · [English version below](#terms-of-service--omnizap)
 
-Éditeur : **AnthLab** · Contact : **contact.anthlab@gmail.com**
+Éditeur : **AnthLabs** · Contact : **contact.anthlab@gmail.com**
 
 ## 1. L'application
 OmniZap est une télécommande universelle pour TV : elle commande les TV par le Wi-Fi,
@@ -30,7 +30,7 @@ propriétaire, et dans le respect des droits d'auteur. OmniZap ne contourne aucu
 protection : le contenu protégé (Netflix, chaînes payantes…) n'est ni dupliqué ni capté.
 
 ## 5. Responsabilité
-OmniZap est fourni « en l'état ». Dans les limites permises par la loi, AnthLab ne
+OmniZap est fourni « en l'état ». Dans les limites permises par la loi, AnthLabs ne
 peut être tenu responsable d'une indisponibilité, d'une incompatibilité ou d'un
 dommage indirect lié à l'utilisation de l'application. Rien dans ces conditions ne
 limite les garanties légales dont bénéficient les consommateurs.
@@ -54,7 +54,7 @@ protections impératives de son pays de résidence.
 
 *Last updated: November 9, 2026*
 
-Publisher: **AnthLab** · Contact: **contact.anthlab@gmail.com**
+Publisher: **AnthLabs** · Contact: **contact.anthlab@gmail.com**
 
 ## 1. The app
 OmniZap is a universal TV remote: it controls TVs over Wi-Fi, the phone's infrared
@@ -81,7 +81,7 @@ compliance with copyright. OmniZap does not bypass any protection: protected con
 (Netflix, pay channels…) is neither mirrored nor captured.
 
 ## 5. Liability
-OmniZap is provided "as is". To the extent permitted by law, AnthLab is not liable for
+OmniZap is provided "as is". To the extent permitted by law, AnthLabs is not liable for
 unavailability, incompatibility or indirect damage arising from use of the app. Nothing
 in these terms limits the statutory warranties consumers are entitled to.
 
