@@ -23,14 +23,19 @@ et il fonctionne avec toutes les TV Sharp sous Android TV ou Google TV
 - Raccourcis clavier quand on l'utilise depuis un ordinateur (flèches, Entrée, Échap, +/−, espace)
 - Installable sur l'écran d'accueil du téléphone (PWA)
 
-## 📱 Application Android OmniZap (version de test)
+## 📱 Application Android OmniZap
+
+**OmniZap est disponible sur Google Play :**
+<https://play.google.com/store/apps/details?id=app.omnizap.remote>
+(télécommande gratuite ; OmniZap Pro en achat unique, sans abonnement ni publicité).
+Vidéo de présentation : <https://youtube.com/shorts/xHmjESbrXCQ>
 
 Le dossier `android/` contient **OmniZap**, une **application Android autonome** : le
 téléphone pilote directement la TV, **sans ordinateur ni serveur**. Elle reprend
 toutes les fonctions (appairage, touches, texte, allumage par le réseau,
 liste des applications) et ajoute les **boutons de volume du téléphone**.
 
-**Installer la dernière version sur le téléphone :**
+**Installer une version de test (GitHub, hors Play Store) :**
 
 1. Sur le téléphone, connecté à votre compte GitHub, ouvrez la page
    [Releases du dépôt](../../releases/tag/android-latest) et téléchargez
@@ -39,7 +44,8 @@ liste des applications) et ajoute les **boutons de volume du téléphone**.
    d'applications « de sources inconnues » pour votre navigateur ou
    gestionnaire de fichiers : acceptez.
 3. Si Play Protect affiche un avertissement, choisissez « Installer quand même »
-   (l'application n'est pas encore publiée sur le Play Store).
+   (cette version de test n'est pas signée par le Play Store). Pour un usage
+   normal, installez plutôt OmniZap depuis Google Play.
 
 Chaque modification du dossier `android/` produit automatiquement une nouvelle
 version (GitHub Actions), qui s'installe par-dessus la précédente.
@@ -51,8 +57,8 @@ version (GitHub Actions), qui s'installe par-dessus la précédente.
 > l'ancienne application.
 
 > ⚠️ L'APK est signé avec une **clé de test publique** (`android/app/test-signing.keystore`).
-> Elle convient pour les essais, pas pour le Play Store : il faudra une clé
-> privée avant toute publication.
+> Elle convient pour les essais ; la version Play Store est signée avec la clé
+> d'envoi privée (secrets GitHub, voir PLAY_STORE.md).
 
 ### 🚀 Publication sur le Play Store
 

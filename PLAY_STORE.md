@@ -1,5 +1,11 @@
 # Publier OmniZap sur le Play Store
 
+> **Statut :** OmniZap est **publié en production** depuis le 10 décembre 2026
+> (version 1.0.5) : <https://play.google.com/store/apps/details?id=app.omnizap.remote>.
+> Pour une mise à jour : étape 2 avec le numéro suivant (1.0.6, 1.0.7…), puis
+> Play Console → **Production → Create new release**, envoi du `.aab`, notes de
+> version, **Send for review**.
+
 Ce qui est prêt dans le dépôt :
 
 | Élément | Où |
