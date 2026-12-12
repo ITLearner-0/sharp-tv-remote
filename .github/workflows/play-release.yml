@@ -60,12 +60,6 @@ jobs:
             echo "::error::App Bundle non signé avec la clé d'envoi."
             exit 1
           }
-          # Symboles du code natif joints (avertissement « symboles de débogage » de Play Console).
-          if unzip -l app/build/outputs/bundle/release/app-release.aab | grep -q "BUNDLE-METADATA/com.android.tools.build.debugsymbols/"; then
-            echo "Symboles de débogage natifs : joints."
-          else
-            echo "::warning::Symboles de débogage natifs absents du bundle."
-          fi
           cp app/build/outputs/bundle/release/app-release.aab "omnizap-${{ inputs.version_name }}.aab"
           rm -f "$RUNNER_TEMP/upload.keystore"
 

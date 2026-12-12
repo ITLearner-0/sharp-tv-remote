@@ -5,6 +5,10 @@
 > Pour une mise à jour : étape 2 avec le numéro suivant (1.0.6, 1.0.7…), puis
 > Play Console → **Production → Create new release**, envoi du `.aab`, notes de
 > version, **Send for review**.
+>
+> L'avertissement « symboles de débogage manquants » peut être ignoré : le seul
+> code natif est une bibliothèque androidx fournie déjà dépouillée de ses
+> symboles, il n'y a donc rien à joindre (essai fait en 1.0.6, aucun symbole extrait).
 
 Ce qui est prêt dans le dépôt :
 

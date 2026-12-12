@@ -48,9 +48,6 @@ android {
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             signingConfig = signingConfigs.findByName("upload") ?: signingConfigs.getByName("test")
-            // Joint au bundle la table des symboles du code natif (bibliothèque androidx),
-            // pour des rapports de plantage lisibles dans Play Console.
-            ndk { debugSymbolLevel = "SYMBOL_TABLE" }
         }
         debug {
             signingConfig = signingConfigs.getByName("test")
